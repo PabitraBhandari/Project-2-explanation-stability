@@ -57,8 +57,8 @@ Proposal:
 Generate a separate independent synthetic
 cohort using the same generating process.
 
-Candidate generation seed: 2027
-Candidate cohort size: 700
+Evaluation generation seed: 2027
+Evaluation pool size: 700
 
 The fixed cohort must not be used to train
 or select the models.
@@ -66,8 +66,9 @@ or select the models.
 It will support consistent comparisons
 of explanations across model fits.
 
-Cohort size and seed remain subject to
-final protocol review.
+Evaluation pool: 700 observations, seed 2027.
+Fixed subset: 200 stratified observations,
+sampling seed 2030.
 
 ## Preprocessing Controls
 
@@ -124,8 +125,9 @@ recommended for the primary SHAP comparison.
 The background must remain unchanged across
 the models and repeated splits.
 
-Its size, random seed, and sampling procedure
-will be specified before experimentation.
+Use 100 independently generated observations,
+generation seed 2028, and the same
+feature-generation distribution.
 
 ### Evaluation Cohort
 
@@ -150,5 +152,8 @@ faithfulness or causal feature importance.
 
 ### Finalization Status
 
-These safeguards are proposed.
-Model and explanation settings are pending.
+These safeguards are documented for
+final methodology review.
+Model and explanation settings are drafted
+in phase1_model_explanation_protocol.md.
+Final methodology audit pending.

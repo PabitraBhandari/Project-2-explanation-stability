@@ -105,5 +105,6 @@ Explanation stability does not establish explanation
 faithfulness, causal importance, or model fairness.
 
 Research status:
-Definitions are preliminary and must be finalized
-after reviewing the relevant academic literature.
+Operational definitions have been documented
+and reviewed against the relevant literature.
+Final methodology approval remains pending.

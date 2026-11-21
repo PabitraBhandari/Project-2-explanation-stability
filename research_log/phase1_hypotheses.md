@@ -90,4 +90,5 @@ derived from Project 1.
 ## Status
 
 Hypotheses drafted before experimentation.
-Experimental protocol pending.
+Experimental protocol drafted.
+Final methodology audit pending.
