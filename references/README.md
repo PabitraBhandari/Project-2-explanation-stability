@@ -7,7 +7,7 @@ Purpose:
 Document published work that informs our research questions,
 experimental methodology, and interpretation.
 
-## Paper 1 — Explainability Foundations
+## Paper 1: Explainability Foundations
 
 Ribeiro, M. T., Singh, S., & Guestrin, C. (2016).
 "Why Should I Trust You?": Explaining the Predictions
@@ -23,7 +23,7 @@ Connection:
 Explains why predictive accuracy alone is insufficient
 to assess how a model makes decisions.
 
-## Paper 2 — Explanation Reliability
+## Paper 2: Explanation Reliability
 
 Slack, D., Hilgard, S., Jia, E., Singh, S.,
 & Lakkaraju, H. (2020).
@@ -41,7 +41,7 @@ Connection:
 Motivates careful interpretation of explanations
 and recognition of their limitations.
 
-## Paper 3 — Explanation Stability
+## Paper 3: Explanation Stability
 
 Gan, Y., Mao, Y., Zhang, X., Ji, S., Pu, Y.,
 Han, M., Yin, J., & Wang, T. (2022).
@@ -75,8 +75,8 @@ adversarial attacks from the cited papers.
 ## Literature Review Status
 
 Initial three ACM papers: Reviewed.
-Original SHAP paper: To be studied.
-Permutation importance foundations: To be studied.
-Additional stability literature: To be reviewed.
+Original SHAP paper: Preliminary notes completed; further critical reading remains.
+Permutation importance foundations: Preliminary notes completed; further critical reading remains.
+Additional stability literature: Preliminary synthesis completed; further review remains.
 
-No Project 2 experimental findings have been established.
+RQ1 through RQ4 experiments are complete. All 11 research CSV files passed fresh-environment reproduction. See the research findings log and reproducibility guide.

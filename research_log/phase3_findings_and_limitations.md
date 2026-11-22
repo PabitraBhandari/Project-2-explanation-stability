@@ -1,4 +1,4 @@
-# Project 2 — Verified Findings and Limitations
+# Project 2: Verified Findings and Limitations
 
 ## Research title
 
@@ -7,7 +7,7 @@ Different Models and Data Splits?
 
 ## Status
 
-RQ1–RQ4 computational analyses completed.
+RQ1-RQ4 computational analyses completed.
 
 Numerical claims independently checked during Phase 3,
 Audit 4B.
@@ -48,7 +48,7 @@ explains approval probabilities.
 Permutation importance uses balanced accuracy with
 20 repeats per feature.
 
-## RQ1 — Predictive performance
+## RQ1: Predictive performance
 
 Mean balanced accuracy across five splits:
 
@@ -68,7 +68,7 @@ The observed performance differences were small.
 The study does not establish that any model family is
 generally superior.
 
-## RQ2 — Agreement between explanation methods
+## RQ2: Agreement between explanation methods
 
 Mean Spearman correlation across five splits:
 
@@ -90,7 +90,7 @@ top-two feature sets.
 Agreement does not establish explanation faithfulness
 or correctness.
 
-## RQ3 — Stability across training splits
+## RQ3: Stability across training splits
 
 Mean pairwise Spearman correlation across ten split pairs
 per model and explanation method:
@@ -118,7 +118,7 @@ top-two feature sets than the other tested models.
 
 These findings describe the tested configurations only.
 
-## RQ4 — Performance versus explanation stability
+## RQ4: Performance versus explanation stability
 
 Decision Tree had the highest mean predictive
 performance, while Random Forest had the highest
@@ -178,8 +178,7 @@ Phase 3 audits completed so far:
   and RQ3 ranking comparisons
 - Audit 4B: Numerical verification of central findings
 
-Full end-to-end reproducibility and source-level
-methodology review remain to be completed.
+Subsequent Phase 3 work completed end-to-end reproduction. All 11 research CSV files were reproduced successfully in a fresh Python 3.12.13 environment on macOS ARM64. The source-code methodology review was completed later during Phase 4C. Cross-platform reproduction has not been verified.
 
 ## Primary result files
 
