@@ -9,30 +9,31 @@ importance on synthetic loan-approval data.
 
 ## Project Status
 
-- Research questions RQ1–RQ4: Completed
-- Computational experiments: Completed
-- Research integrity audits: Completed
-- Fresh-environment reproducibility: Verified on macOS ARM64
-- Research figures and formal report: Upcoming
+- RQ1 to RQ4 experiments: Completed
+- Scientific and numerical audits: Completed
+- Research paper: Completed in Markdown
+- Research figures: Four completed in PNG and PDF
+- Reproducibility: Verified on Python 3.12.13, macOS ARM64
+- Portfolio presentation: Phase 5 in progress
 
 ## Research Questions
 
-**RQ1 — Predictive Performance**
+**RQ1: Predictive Performance**
 
 How do Decision Tree, Random Forest, and Logistic Regression
 models differ in predictive performance?
 
-**RQ2 — Explanation Agreement**
+**RQ2: Explanation Agreement**
 
 How consistently do SHAP and permutation importance identify
 influential features?
 
-**RQ3 — Explanation Stability**
+**RQ3: Explanation Stability**
 
 How stable are feature-importance rankings across different
 training/test splits?
 
-**RQ4 — Performance Versus Stability**
+**RQ4: Performance Versus Stability**
 
 Does higher predictive performance correspond to more stable
 explanations?
@@ -87,7 +88,7 @@ fitted exclusively on their training observations.
 
 ## Key Research Findings
 
-### RQ1 — Predictive Performance
+### RQ1: Predictive Performance
 
 | Model | Mean Balanced Accuracy |
 |---|---:|
@@ -97,7 +98,7 @@ fitted exclusively on their training observations.
 
 Predictive performance was similar across the three models.
 
-### RQ2 — Explanation Agreement
+### RQ2: Explanation Agreement
 
 Mean Spearman correlation between SHAP and permutation
 importance rankings:
@@ -111,7 +112,7 @@ importance rankings:
 Both methods showed high positive ranking agreement within
 the tested experimental configurations.
 
-### RQ3 — Explanation Stability
+### RQ3: Explanation Stability
 
 Mean Spearman rank stability across ten training-split pairs:
 
@@ -127,7 +128,7 @@ stability for both explanation methods.
 Exact SHAP produced higher mean rank stability than
 permutation importance for all three models.
 
-### RQ4 — Performance Versus Stability
+### RQ4: Performance Versus Stability
 
 Decision Tree achieved the highest observed mean balanced
 accuracy, while Random Forest achieved the highest observed
@@ -139,23 +140,59 @@ match the ordering of explanation stability in this experiment.
 This is a descriptive finding, not a general statistical
 or causal conclusion.
 
+## Research Outputs
+
+The completed independent research paper includes
+the experimental methodology, results, discussion,
+limitations, and academic references.
+
+**[Read the Research Paper](report/research_paper.md)**
+
+### Research Figures
+
+| Research Question | PNG | PDF |
+|---|---|---|
+| RQ1: Predictive Performance | [View](figures/rq1_predictive_performance.png) | [View](figures/rq1_predictive_performance.pdf) |
+| RQ2: Explanation Agreement | [View](figures/rq2_explanation_agreement.png) | [View](figures/rq2_explanation_agreement.pdf) |
+| RQ3: Explanation Stability | [View](figures/rq3_explanation_stability.png) | [View](figures/rq3_explanation_stability.pdf) |
+| RQ4: Performance Versus Stability | [View](figures/rq4_performance_vs_stability.png) | [View](figures/rq4_performance_vs_stability.pdf) |
+
+### Featured Research Figures
+
+**RQ2: Agreement between explanation methods**
+
+![RQ2 explanation agreement](figures/rq2_explanation_agreement.png)
+
+**RQ3: Stability across training splits**
+
+![RQ3 explanation stability](figures/rq3_explanation_stability.png)
+
+These figures describe the tested configurations.
+They do not establish statistical significance or causality.
+
 ## Reproduce the Research
 
 The experiment was successfully reproduced in a fresh
 Python 3.12.13 environment on macOS ARM64.
 
-Create and activate a Python environment:
+Create and activate a Python 3.12 environment:
 
-    python3.12 -m venv .venv
-    source .venv/bin/activate
+```bash
+python3.12 -m venv .venv
+source .venv/bin/activate
+```
 
 Install the pinned dependencies:
 
-    python -m pip install -r requirements-lock.txt
+```bash
+python -m pip install -r requirements-lock.txt
+```
 
 Run the complete reproduction and verification process:
 
-    python -m src.reproduce_all
+```bash
+python -m src.reproduce_all
+```
 
 The script independently regenerates and compares all
 11 research CSV files.
@@ -167,17 +204,17 @@ instructions and experimental settings.
 
 ## Repository Structure
 
-- src/ — Dataset generation, models, explanation methods,
+- `src/`: Dataset generation, models, explanation methods,
   research analyses, and reproduction script
-- results/ — Verified research CSV files
-- research_log/ — Research protocols, hypotheses, audits,
+- `results/`: Verified research CSV files
+- `research_log/`: Research protocols, hypotheses, audits,
   findings, and limitations
-- references/ — Research literature and synthesis
-- figures/ — Research visualizations
-- report/ — Formal research report
-- notebooks/ — Exploratory notebooks
-- requirements.txt — Primary Python dependencies
-- requirements-lock.txt — Complete pinned dependencies
+- `references/`: Research literature and synthesis
+- `figures/`: Research visualizations
+- `report/`: Formal research report
+- `notebooks/`: Exploratory notebooks
+- `requirements.txt`: Primary Python dependencies
+- `requirements-lock.txt`: Complete pinned dependencies
 
 ## Research Limitations
 
