@@ -1,0 +1,16 @@
+model,split_seed,spearman,top_two_jaccard,spearman_defined,jaccard_defined,top_two_boundary_tie_a,top_two_boundary_tie_b,tied_positions_a,tied_positions_b
+decision_tree,42,0.8999999999999998,1,True,True,False,False,0,0
+decision_tree,52,0.8999999999999998,1,True,True,False,False,0,0
+decision_tree,62,0.8999999999999998,1,True,True,False,False,0,0
+decision_tree,72,0.99999999999999989,1,True,True,False,False,0,0
+decision_tree,82,0.97467943448089644,1,True,True,False,False,0,1
+random_forest,42,0.8999999999999998,1,True,True,False,False,0,0
+random_forest,52,0.99999999999999989,1,True,True,False,False,0,0
+random_forest,62,0.8999999999999998,1,True,True,False,False,0,0
+random_forest,72,0.99999999999999989,1,True,True,False,False,0,0
+random_forest,82,0.99999999999999989,1,True,True,False,False,0,0
+logistic_regression,42,0.99999999999999989,1,True,True,False,False,0,0
+logistic_regression,52,0.8999999999999998,1,True,True,False,False,0,0
+logistic_regression,62,0.8999999999999998,1,True,True,False,False,0,0
+logistic_regression,72,0.99999999999999989,1,True,True,False,False,0,0
+logistic_regression,82,0.8999999999999998,0.33333333333333331,True,True,False,False,0,0

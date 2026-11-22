@@ -1,0 +1,4 @@
+model,n_splits,shap_boundary_tie_count,permutation_boundary_tie_count,spearman_defined,spearman_undefined,spearman_mean,spearman_median,spearman_min,spearman_max,top_two_jaccard_defined,top_two_jaccard_undefined,top_two_jaccard_mean,top_two_jaccard_median,top_two_jaccard_min,top_two_jaccard_max
+decision_tree,5,0,0,5,0,0.93493588689617924,0.8999999999999998,0.8999999999999998,0.99999999999999989,5,0,1,1,1,1
+random_forest,5,0,0,5,0,0.95999999999999974,0.99999999999999989,0.8999999999999998,0.99999999999999989,5,0,1,1,1,1
+logistic_regression,5,0,0,5,0,0.93999999999999984,0.8999999999999998,0.8999999999999998,0.99999999999999989,5,0,0.86666666666666659,1,0.33333333333333331,1
