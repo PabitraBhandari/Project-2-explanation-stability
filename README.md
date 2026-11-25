@@ -146,7 +146,7 @@ The completed independent research paper includes
 the experimental methodology, results, discussion,
 limitations, and academic references.
 
-**[Read the Research Paper](report/research_paper.md)**
+**Research Paper:** [Read PDF](report/research_paper.pdf) | [Read Markdown](report/research_paper.md)
 
 ### Research Figures
 

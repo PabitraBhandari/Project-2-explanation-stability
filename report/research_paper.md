@@ -1,6 +1,6 @@
 # How Stable Are Machine Learning Explanations Across Different Models and Data Splits?
 
-*Independent Research Paper: Working Draft*
+*Independent Research Paper*
 
 ## Abstract
 
